@@ -1,0 +1,29 @@
+url: "https://api-test.xiaoluyuyin.com"
+name: "server-game"
+port: "8080"
+prefix: ""
+product: false
+jwt:
+  secret: ""
+db:
+  host: "10.0.18.56"
+  port: 3306
+  user: "root"
+  password: ""
+  database:
+    main: "sw_app"
+    game: "sw_game"
+redis:
+  host: "10.0.18.56"
+  port: 6379
+  user: ""
+  password: ""
+  database: 1
+  tls: false
+rongcloud:
+  key: ""
+  secret: ""
+auth:
+  url: ""
+  name: ""
+  token: ""
